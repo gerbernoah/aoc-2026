@@ -1,0 +1,14 @@
+[
+  {
+    "label": "AoC: run",
+    "command": "python",
+    "args": ["$ZED_FILE"],
+    "cwd": "$ZED_DIRNAME"
+  },
+  {
+    "label": "AoC: run example",
+    "command": "python",
+    "args": ["$ZED_FILE", "-e"],
+    "cwd": "$ZED_DIRNAME"
+  }
+]
